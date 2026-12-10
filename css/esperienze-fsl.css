@@ -1,0 +1,47 @@
+/* ===== Stili specifici della pagina esperienze-fsl ===== */
+
+.titolo-pagina,
+.attestato {
+	margin-bottom: 20px;
+	padding: 0 20px;
+	background-color: var(--bordeaux);
+	border: 4px solid var(--bordeaux-scuro);
+	border-radius: 10px;
+}
+
+.titolo-pagina h2,
+.attestato h3 {
+	margin: 15px 0;
+	color: var(--sfondo);
+	font-family: Verdana, sans-serif;
+	text-align: center;
+}
+
+.titolo-pagina h2 {
+	font-size: 32px;
+}
+
+.attestato h3 {
+	font-size: 24px;
+}
+
+.immagini {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 15px;
+	padding-bottom: 15px;
+}
+
+.immagini img {
+	max-width: 100%;
+	height: auto;
+}
+
+.immagini .verticale {
+	width: 500px;
+}
+
+.immagini .orizzontale {
+	width: 700px;
+}

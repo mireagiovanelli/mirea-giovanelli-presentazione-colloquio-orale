@@ -1,0 +1,105 @@
+/* ===== Foglio di stile comune a tutte le pagine ===== */
+
+:root {
+	--sfondo: #feffd8;
+	--bordeaux: #800000;
+	--bordeaux-scuro: #3c0000;
+	--testo: #1a1a1a;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-padding-top: 90px;
+}
+
+body {
+	margin: 0;
+	padding: 20px;
+	background-color: var(--sfondo);
+	color: var(--testo);
+	font-family: Arial, sans-serif;
+	font-size: 18px;
+	line-height: 1.5;
+	text-align: justify;
+}
+
+/* Barra di navigazione fissa */
+.barra {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 10;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 15px;
+	background-color: var(--bordeaux);
+	border-bottom: 4px solid var(--bordeaux-scuro);
+}
+
+.barra p,
+.barra h1 {
+	margin: 0 auto 0 0;
+	color: var(--sfondo);
+	font-family: Verdana, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	text-align: left;
+}
+
+.barra ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.barra a {
+	display: block;
+	width: 200px;
+	padding: 8px 0;
+	background-color: var(--sfondo);
+	border: 3px solid var(--bordeaux-scuro);
+	border-radius: 10px;
+	color: var(--bordeaux);
+	font-family: Verdana, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+}
+
+.barra a:hover,
+.barra a:focus-visible {
+	background-color: var(--bordeaux-scuro);
+	color: var(--sfondo);
+}
+
+/* Contenitore principale */
+main {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding-top: 120px;
+}
+
+@media (max-width: 700px) {
+	body {
+		font-size: 16px;
+	}
+
+	.barra a {
+		width: auto;
+		padding: 8px 12px;
+	}
+
+	main {
+		padding-top: 190px;
+	}
+}
